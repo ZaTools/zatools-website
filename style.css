@@ -438,6 +438,26 @@ nav ul li a:hover:after {
     font-size: 1.1em;
 }
 
+.tool-icon.mmt-icon {
+    border-radius: 22%;
+    vertical-align: top;
+}
+
+.mmt-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.mmt-links a:not(.tool-link) {
+    color: var(--primary-dark);
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 /* お問い合わせセクションのスタイル */
 .contact {
     background-color: var(--bg-color);
