@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MMT Calculator | 도수근력검사 기록과 변화 비교</title>
-<meta name="description" content="좌우 근력을 기록하고 근육과 신경의 관계를 그림으로 확인하세요. 재검사할 때는 이전과 등급이 달라진 근육만 모아 볼 수 있습니다.">
+<title>MMT Calculator | 도수근력검사 기록 및 비교 앱</title>
+<meta name="description" content="MMT Calculator로 iPhone과 iPad에서 도수근력검사(MMT) 결과를 기록하세요. 표준 MMT 기록을 최대 3회까지 비교하고 등급이 달라진 항목을 확인한 뒤 결과를 PDF로 공유할 수 있습니다.">
 <meta name="theme-color" content="#021326">
 <link rel="icon" href="./mmt.png" type="image/png">
 <link rel="canonical" href="https://zatools.github.io/zatools-website/mmt/ko.html">
@@ -17,9 +17,10 @@
 <link rel="alternate" hreflang="zh-Hant" href="https://zatools.github.io/zatools-website/mmt/zh-Hant.html">
 <link rel="alternate" hreflang="x-default" href="https://zatools.github.io/zatools-website/mmt/">
 <meta property="og:type" content="website"><meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="MMT Calculator | 도수근력검사 기록과 변화 비교">
-<meta property="og:description" content="좌우 근력을 기록하고 근육과 신경의 관계를 그림으로 확인하세요. 재검사할 때는 이전과 등급이 달라진 근육만 모아 볼 수 있습니다."><meta property="og:url" content="https://zatools.github.io/zatools-website/mmt/ko.html"><meta property="og:image" content="https://zatools.github.io/zatools-website/mmt/arm.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MMT Calculator | 도수근력검사 기록과 변화 비교", "inLanguage": "ko", "description": "좌우 근력을 기록하고 근육과 신경의 관계를 그림으로 확인하세요. 재검사할 때는 이전과 등급이 달라진 근육만 모아 볼 수 있습니다.", "about": {"@type": "MobileApplication", "name": "MMT Calculator", "applicationCategory": "MedicalApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/app/id6744838594"}, "url": "https://zatools.github.io/zatools-website/mmt/ko.html"}</script>
+<meta property="og:site_name" content="ZaTools">
+<meta property="og:title" content="MMT Calculator | 도수근력검사 기록 및 비교 앱">
+<meta property="og:description" content="MMT Calculator로 iPhone과 iPad에서 도수근력검사(MMT) 결과를 기록하세요. 표준 MMT 기록을 최대 3회까지 비교하고 등급이 달라진 항목을 확인한 뒤 결과를 PDF로 공유할 수 있습니다."><meta property="og:url" content="https://zatools.github.io/zatools-website/mmt/ko.html"><meta property="og:image" content="https://zatools.github.io/zatools-website/mmt/arm.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MMT Calculator | 도수근력검사 기록 및 비교 앱", "inLanguage": "ko", "description": "MMT Calculator로 iPhone과 iPad에서 도수근력검사(MMT) 결과를 기록하세요. 표준 MMT 기록을 최대 3회까지 비교하고 등급이 달라진 항목을 확인한 뒤 결과를 PDF로 공유할 수 있습니다.", "publisher": {"@type": "Organization", "name": "ZaTools", "url": "https://zatools.github.io/zatools-website/"}, "about": {"@type": "MobileApplication", "name": "MMT Calculator", "applicationCategory": "MedicalApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/app/id6744838594", "image": "https://zatools.github.io/zatools-website/mmt/mmt.png"}, "url": "https://zatools.github.io/zatools-website/mmt/ko.html", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ZaTools", "item": "https://zatools.github.io/zatools-website/"}, {"@type": "ListItem", "position": 2, "name": "MMT Calculator", "item": "https://zatools.github.io/zatools-website/mmt/ko.html"}]}, "dateModified": "2026-12-26"}</script>
 <link rel="preload" as="image" href="./arm.jpg">
 <link rel="stylesheet" href="./style.css">
 <script src="./main.js" defer></script>
@@ -40,12 +41,12 @@
 <div class="leadcopy">
 <div class="caption">도수근력검사(MMT)</div>
 <h1><span>근력을 기록하고</span> <span>변화를 확인하세요</span></h1>
-<p class="intro">좌우 근력을 기록하고 근육과 신경의 관계를 그림으로 확인하세요. 재검사할 때는 이전과 등급이 달라진 근육만 모아 볼 수 있습니다.</p>
+<p class="intro">iPhone과 iPad에서 좌우 근력을 기록하고 근육과 신경의 관계를 그림으로 확인하세요. 재검사할 때는 이전과 등급이 달라진 근육만 모아 볼 수 있습니다.</p>
 <div class="get"><a class="download" href="https://apps.apple.com/app/id6744838594"><img alt="App Store에서 다운로드" height="52" src="./badge-ko-kr.svg"></a><span><svg class="ic devices" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2.5" width="14" height="19" rx="2"/><rect x="12" y="8" width="10" height="13.5" rx="1.75" fill="var(--night)"/><path d="M16 19h2M7 18.5h2"/></svg>iPhone 및 iPad용</span></div>
 <p class="pending">앱의 한국어 지원은 다음 업데이트에서 제공될 예정입니다.</p>
 </div></div></div>
 <section id="features" class="white"><div class="shell">
-<h2>첫 검사부터 재평가까지</h2>
+<h2>도수근력검사 기록부터 재평가까지</h2>
 <div class="features"><article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11h-5a5 5 0 0 0-5 5v33a5 5 0 0 0 5 5h30a5 5 0 0 0 5-5V16a5 5 0 0 0-5-5h-5"/><rect x="22" y="6" width="20" height="10" rx="4"/><path class="light" d="m21 29 3 3 5-6m-8 16 3 3 5-6"/><path d="M35 30h8M35 43h8"/></svg><h3>검사 방법을 확인하며 기록</h3><p>근육 이름, 관절 또는 동작으로 근육을 찾아 한쪽이나 양쪽의 등급을 입력하세요. 검사 중에 자세와 고정 방법, 저항을 주는 방향을 확인한 뒤 바로 입력 화면으로 돌아갈 수 있습니다.</p></article>
 <article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v20m4-23 21 10m-21 16 21-10m6-9V16m0 22v10"/><circle cx="15" cy="16" r="5.5"/><circle cx="15" cy="48" r="5.5"/><circle class="light" cx="46" cy="32" r="7"/><circle cx="46" cy="11" r="4"/><circle cx="46" cy="53" r="4"/></svg><h3>근육과 신경의 관계 확인</h3><p>이미 검사한 근육을 선택하면 같은 신경근이나 말초신경과 관련된 다른 근육을 찾을 수 있습니다. 아직 검사하지 않은 근육만 골라 여러 개를 한 번에 추가하세요.</p></article>
 <article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10v39a4 4 0 0 0 4 4h42"/><path class="light" d="m16 37 11-12 11 6 15-17"/><g fill="white"><circle cx="16" cy="37" r="3.5"/><circle cx="27" cy="25" r="3.5"/><circle cx="38" cy="31" r="3.5"/><circle cx="53" cy="14" r="3.5"/></g></svg><h3>이전 검사와 비교</h3><p>이전과 같은 항목으로 재검사하고 표준 MMT 기록을 최대 3회까지 비교하세요. 등급이 달라진 항목만 확인하고 결과 요약을 A4 크기의 PDF로 공유할 수 있습니다.</p></article>
@@ -69,6 +70,6 @@
 <footer><div class="shell">
 <div class="footerbrand"><a href="#top" class="brand"><img width="44" height="44" src="./mmt.png" alt="">MMT Calculator</a><a class="download" href="https://apps.apple.com/app/id6744838594"><img alt="App Store에서 다운로드" height="52" src="./badge-ko-kr.svg"></a></div>
 <div class="about"><p>MMT Calculator는 신경과 의사가 진료 현장에서 느낀 필요를 바탕으로 개발한 ZaTools의 앱입니다.</p><p>앱에서 계산한 점수는 입력한 등급과 앱에 저장된 연관 관계 및 가중치에 따른 참고값입니다. 이 앱은 질환의 진단이나 치료를 목적으로 하지 않습니다. 의료적 결정을 내리기 전에 의사와 상담하세요.</p></div>
-<div class="legal"><span>© ZaTools</span><a href="https://zatools.github.io/zatools-website/">ZaTools 소개</a><a href="https://tan-floor-9dc.notion.site/MMTcalculator-1da81ace2b18804b9f62fc84edf467e2">개인정보 처리방침</a></div>
+<div class="legal"><span>© ZaTools</span><nav><a href="https://zatools.github.io/zatools-website/">ZaTools 소개</a> › <a href="#top" aria-current="page">MMT Calculator</a></nav><a href="https://tan-floor-9dc.notion.site/MMTcalculator-1da81ace2b18804b9f62fc84edf467e2">개인정보 처리방침</a></div>
 </div></footer>
 </div></body></html>
