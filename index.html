@@ -6,7 +6,7 @@
     <title>ZaTools - 誇りを持って支える人の、支えに。医療従事者のための支援ツール</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="ZaToolsは神経内科専門医が開発した医療従事者向け支援ツールです。MMT計算機、EDSS評価ツール、UPDRS記録システムなど、現場から生まれた直感的なツールを提供しています。">
+    <meta name="description" content="ZaToolsは神経内科専門医が開発した医療従事者向け支援ツールです。MMT Calculator（徒手筋力検査の記録アプリ）、EDSS評価ツール、UPDRS記録システムなど、現場から生まれた直感的なツールを提供しています。">
     <meta name="keywords" content="ZaTools,医療ツール,神経内科,MMT,EDSS,UPDRS,NIHSS,医療従事者,支援ツール,多発性硬化症,パーキンソン病,脳卒中,医療現場">
     <meta name="author" content="ZaTools">
     <meta name="robots" content="index, follow">
@@ -15,10 +15,10 @@
     
     <!-- Open Graph Tags -->
     <meta property="og:title" content="ZaTools - 医療従事者のための支援ツール">
-    <meta property="og:description" content="神経内科専門医が開発した医療現場に根ざした直感的な支援ツール。MMT計算機、EDSS評価、UPDRS記録など多彩なツールを提供。">
+    <meta property="og:description" content="神経内科専門医が開発した医療現場に根ざした直感的な支援ツール。MMT Calculator（徒手筋力検査の記録アプリ）、EDSS評価、UPDRS記録など多彩なツールを提供。">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://zatools.com">
-    <meta property="og:image" content="https://zatools.com/images/logo.png">
+    <meta property="og:url" content="https://zatools.github.io/zatools-website/">
+    <meta property="og:image" content="https://zatools.github.io/zatools-website/images/logo.png">
     <meta property="og:site_name" content="ZaTools">
     <meta property="og:locale" content="ja_JP">
     
@@ -26,7 +26,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="ZaTools - 医療従事者のための支援ツール">
     <meta name="twitter:description" content="神経内科専門医が開発した医療現場に根ざした直感的な支援ツール">
-    <meta name="twitter:image" content="https://zatools.com/images/logo.png">
+    <meta name="twitter:image" content="https://zatools.github.io/zatools-website/images/logo.png">
     
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -35,7 +35,7 @@
         "@type": "WebSite",
         "name": "ZaTools",
         "description": "医療従事者のための支援ツール",
-        "url": "https://zatools.com",
+        "url": "https://zatools.github.io/zatools-website/",
         "author": {
             "@type": "Person",
             "name": "ZaTools開発チーム",
@@ -44,18 +44,14 @@
         "publisher": {
             "@type": "Organization",
             "name": "ZaTools",
-            "url": "https://zatools.com"
-        },
-        "potentialAction": {
-            "@type": "SearchAction",
-            "target": "https://zatools.com/?search={search_term_string}",
-            "query-input": "required name=search_term_string"
+            "url": "https://zatools.github.io/zatools-website/"
         }
     }
     </script>
     
     <link rel="stylesheet" href="style.css">
-    <link rel="sitemap" type="application/xml" href="./mmt/sitemap.xml">
+    <link rel="canonical" href="https://zatools.github.io/zatools-website/">
+    <link rel="sitemap" type="application/xml" href="./sitemap.xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -135,7 +131,7 @@
                 <div class="tool-card">
                     <img class="tool-icon mmt-icon" width="100" height="100" src="./mmt/mmt.png" alt="">
                     <h3>MMT Calculator</h3>
-                    <p>筋力評価（MMT）から脊髄高位を直感的に把握できる支援ツール。</p>
+                    <p>iPhone・iPadで徒手筋力検査（MMT）の結果を記録し、前回からの変化を比較できます。</p>
                     <div class="mmt-links">
                         <a href="./mmt/" class="tool-link" aria-label="MMT Calculatorの公式サイトを見る（7言語）">
                             <i class="fas fa-globe" aria-hidden="true"></i>
@@ -145,6 +141,18 @@
                             <i class="fab fa-app-store" aria-hidden="true"></i>
                             App Storeで見る
                         </a>
+                        <details class="mmt-languages">
+                            <summary>言語を選ぶ（7言語）</summary>
+                            <div>
+                                <a href="./mmt/ja.html" hreflang="ja" lang="ja">日本語</a>
+                                <a href="./mmt/en.html" hreflang="en" lang="en">English</a>
+                                <a href="./mmt/de.html" hreflang="de" lang="de">Deutsch</a>
+                                <a href="./mmt/ko.html" hreflang="ko" lang="ko">한국어</a>
+                                <a href="./mmt/es.html" hreflang="es" lang="es">Español</a>
+                                <a href="./mmt/it.html" hreflang="it" lang="it">Italiano</a>
+                                <a href="./mmt/zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+                            </div>
+                        </details>
                     </div>
                 </div>
                 <div class="tool-card">

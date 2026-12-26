@@ -458,6 +458,22 @@ nav ul li a:hover:after {
     text-underline-offset: 3px;
 }
 
+.mmt-languages summary {
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--primary-dark);
+    padding: 6px;
+}
+
+.mmt-languages > div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 6px;
+    border-radius: 12px;
+    background-color: var(--secondary-color);
+}
+
 /* お問い合わせセクションのスタイル */
 .contact {
     background-color: var(--bg-color);

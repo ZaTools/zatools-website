@@ -1,21 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://zatools.com/</loc>
-        <lastmod>2025-01-27</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
-    <url>
-        <loc>https://zatools.com/mscal/</loc>
-        <lastmod>2025-01-27</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://zatools.com/updrslogger/</loc>
-        <lastmod>2025-01-27</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-</urlset> 
+  <url><loc>https://zatools.github.io/zatools-website/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mscal/</loc></url>
+  <url><loc>https://zatools.github.io/zatools-website/updrslogger/</loc></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/ja.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/en.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/de.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/ko.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/es.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/it.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://zatools.github.io/zatools-website/mmt/zh-Hant.html</loc><lastmod>2026-12-26</lastmod></url>
+</urlset>
