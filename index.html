@@ -1,242 +1,156 @@
-<!DOCTYPE html>
-<html lang="ja">
+<!doctype html>
+<html lang="ja" id="home">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZaTools - 誇りを持って支える人の、支えに。医療従事者のための支援ツール</title>
-    
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="ZaToolsは神経内科専門医が開発した医療従事者向け支援ツールです。MMT Calculator（徒手筋力検査の記録アプリ）、EDSS評価ツール、UPDRS記録システムなど、現場から生まれた直感的なツールを提供しています。">
-    <meta name="keywords" content="ZaTools,医療ツール,神経内科,MMT,EDSS,UPDRS,NIHSS,医療従事者,支援ツール,多発性硬化症,パーキンソン病,脳卒中,医療現場">
-    <meta name="author" content="ZaTools">
-    <meta name="robots" content="index, follow">
-    <!-- Google Site Verification -->
-    <meta name="google-site-verification" content="rK1bnYNazzMxpbkI7z8f6s4scfcZMfGhLvPTPyTsgpc" />
-    
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="ZaTools - 医療従事者のための支援ツール">
-    <meta property="og:description" content="神経内科専門医が開発した医療現場に根ざした直感的な支援ツール。MMT Calculator（徒手筋力検査の記録アプリ）、EDSS評価、UPDRS記録など多彩なツールを提供。">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://zatools.github.io/zatools-website/">
-    <meta property="og:image" content="https://zatools.github.io/zatools-website/images/logo.png">
-    <meta property="og:site_name" content="ZaTools">
-    <meta property="og:locale" content="ja_JP">
-    
-    <!-- Twitter Card Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ZaTools - 医療従事者のための支援ツール">
-    <meta name="twitter:description" content="神経内科専門医が開発した医療現場に根ざした直感的な支援ツール">
-    <meta name="twitter:image" content="https://zatools.github.io/zatools-website/images/logo.png">
-    
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "ZaTools",
-        "description": "医療従事者のための支援ツール",
-        "url": "https://zatools.github.io/zatools-website/",
-        "author": {
-            "@type": "Person",
-            "name": "ZaTools開発チーム",
-            "jobTitle": "神経内科専門医"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "ZaTools",
-            "url": "https://zatools.github.io/zatools-website/"
-        }
-    }
-    </script>
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="canonical" href="https://zatools.github.io/zatools-website/">
-    <link rel="sitemap" type="application/xml" href="./sitemap.xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ZaTools｜神経内科医がつくる診察と記録のためのツール</title>
+  <meta name="description" content="ZaToolsは神経内科医が開発する医療従事者向けのアプリとWebツールです。MMT Calculator、NeuroEyeTools、EVTsimulator、MS_calの機能と利用方法をご案内します。">
+  <meta name="author" content="ZaTools">
+  <meta name="google-site-verification" content="rK1bnYNazzMxpbkI7z8f6s4scfcZMfGhLvPTPyTsgpc" />
+  <link rel="canonical" href="https://zatools.github.io/zatools-website/">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+  <link rel="icon" type="image/png" href="./images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ZaTools">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://zatools.github.io/zatools-website/">
+  <meta property="og:title" content="ZaTools｜診察と記録を、もっとシンプルに。">
+  <meta property="og:description" content="神経内科医が日々の診療で感じた不便をもとに開発した、医療従事者向けのアプリとWebツールです。">
+  <meta property="og:image" content="https://zatools.github.io/zatools-website/images/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"ZaTools","inLanguage":"ja","url":"https://zatools.github.io/zatools-website/","publisher":{"@type":"Organization","name":"ZaTools","url":"https://zatools.github.io/zatools-website/"}}
+  </script>
+  <link rel="stylesheet" href="./style.css?v=20261229">
 </head>
 <body>
-    <!-- ヘッダー -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                <a href="#home">
-                    <img src="images/logo.png" alt="ZaTools Logo" class="logo-img">
-                </a>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#home">ホーム</a></li>
-                    <li><a href="#vision-mission">ビジョン・ミッション</a></li>
-                    <li><a href="#tools">ツール紹介</a></li>
-                    <li><a href="#contact">お問い合わせ</a></li>
-                </ul>
-            </nav>
-            <div class="menu-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
+</svg>
+<a class="skip" href="#main">本文へ移動</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#home" aria-label="ZaTools ホーム"><span class="mark"><img src="za.webp" width="240" height="240" alt=""></span>ZaTools</a>
+  <nav aria-label="メイン">
+    <a href="#tools">ツール一覧</a>
+    <a href="#vision-mission">ZaToolsについて</a>
+    <a href="#contact" class="contact-link"><svg aria-hidden="true"><use href="#mail"/></svg>お問い合わせ</a>
+  </nav>
+</div></header>
+<main id="main">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap stage">
+      <div class="intro">
+        <p class="eyebrow">Tools for neurology</p>
+        <h1 id="headline"><span>診察と記録を、</span><span>もっとシンプルに。</span></h1>
+        <p class="lede">神経内科医が日々の診療から生み出した、<br>医療従事者向けのアプリとWebツールです。</p>
+        <a class="cta" href="#tools">ツールを見る<svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="art" aria-hidden="true"><img src="fibres.webp" alt="" width="1536" height="1024" fetchpriority="high"></div>
+    </div>
+  </section>
+  <section id="tools" aria-labelledby="tools-title">
+    <div class="wrap">
+      <div class="section-top">
+        <h2 id="tools-title">ツール一覧</h2>
+        <div class="filter" role="group" aria-label="種類で絞り込む" hidden>
+          <button type="button" data-show="all" aria-pressed="true">すべて</button>
+          <button type="button" data-show="app" aria-pressed="false">アプリ</button>
+          <button type="button" data-show="web" aria-pressed="false">Web</button>
         </div>
-    </header>
-
-    <!-- トップセクション -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h2 class="main-copy">ZaToolsとは</h2>
-                <p class="sub-copy">― 現場から生まれた、直感で使える医療支援ツール ―</p>
-                <div class="greeting-text">
-                    <p>ZaToolsは、神経内科を専門とする現役医師が、日々の診療現場での課題から生まれた「医療従事者のための直感的な支援ツール」です。</p>
-                    <p>複雑な判断や業務の中で、もう一歩の安心や一瞬の助けになるような、小さくとも本質を支えるツールを目指して開発を行っています。</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ビジョン・ミッションセクション -->
-    <section id="vision-mission" class="vision-mission">
-        <div class="container">
-            <div class="vision-mission-content">
-                <div class="vision">
-                    <h2 class="section-title">Vision</h2>
-                    <div class="vision-text">
-                        <p class="vision-statement">誇りを持って支える人の、支えに。</p>
-                        <p class="vision-statement">才能と覚悟と情熱を、絶えぬように。</p>
-                        <p class="vision-statement">また、誰かが救われるように。</p>
-                    </div>
-                </div>
-                <div class="mission">
-                    <h2 class="section-title">Mission</h2>
-                    <div class="mission-text">
-                        <p>医療の現場に根ざし、</p>
-                        <p>見えない隔たりを越えて、</p>
-                        <p>現場に寄り添うツールを生み出し、</p>
-                        <p>医療を支える人々の誇りと情熱を守り、</p>
-                        <p>次の時代を担う力へとつなげていく。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ツール紹介セクション -->
-    <section id="tools" class="tools">
-        <div class="container">
-            <h2 class="section-title">医療を支えるツール</h2>
-            <div class="tools-grid">
-                <div class="tool-card">
-                    <img class="tool-icon mmt-icon" width="100" height="100" src="./mmt/mmt.png" alt="">
-                    <h3>MMT Calculator</h3>
-                    <p>徒手筋力検査（MMT）の結果を記録し、髄節・支配神経ごとの分布や経時変化を確認できます。バージョン4.1.0では画面とPDFが7言語に対応します。</p>
-                    <div class="mmt-links">
-                        <a href="./mmt/" class="tool-link" aria-label="MMT Calculatorの公式サイトを見る（7言語）">
-                            <i class="fas fa-globe" aria-hidden="true"></i>
-                            公式サイトを見る
-                        </a>
-                        <a href="https://apps.apple.com/jp/app/mmtcalculator/id6744838594" target="_blank" rel="noopener">
-                            <i class="fab fa-app-store" aria-hidden="true"></i>
-                            App Storeで見る
-                        </a>
-                        <details class="mmt-languages">
-                            <summary>言語を選ぶ（7言語）</summary>
-                            <div>
-                                <a href="./mmt/ja.html" hreflang="ja" lang="ja">日本語</a>
-                                <a href="./mmt/en.html" hreflang="en" lang="en">English</a>
-                                <a href="./mmt/de.html" hreflang="de" lang="de">Deutsch</a>
-                                <a href="./mmt/ko.html" hreflang="ko" lang="ko">한국어</a>
-                                <a href="./mmt/es.html" hreflang="es" lang="es">Español</a>
-                                <a href="./mmt/it.html" hreflang="it" lang="it">Italiano</a>
-                                <a href="./mmt/zh-Hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
-                            </div>
-                        </details>
-                    </div>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <i class="fas fa-heartbeat"></i>
-                    </div>
-                    <h3>EVTsimulator</h3>
-                    <p>血管径とカテーテル選択を視覚的に学べる支援ツール。</p>
-                    <a href="https://apps.apple.com/jp/app/evtsimulator/id6744429676?uo=2" class="tool-link" target="_blank">
-                        <i class="fab fa-app-store"></i>
-                        App Storeで見る
-                    </a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>UPDRS Logger Online</h3>
-                    <p>パーキンソン病の評価スコアをブラウザ上で簡単に記録できるツール。</p>
-                    <a href="/updrslogger/index.html" class="tool-link">近日公開</a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <i class="fas fa-brain"></i>
-                    </div>
-                    <h3>NIHSS Logger</h3>
-                    <p>脳卒中重症度スコアを直感的に記録・管理できるツール。</p>
-                    <span class="status">開発中</span>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3>MS_cal</h3>
-                    <p>多発性硬化症のEDSS/FS評価を効率的に行うWebツール。Kurtzke 1983年論文準拠の正確な計算エンジンを搭載。</p>
-                    <a href="/mscal/index.html" class="tool-link">
-                        <i class="fas fa-external-link-alt"></i>
-                        Web版を使用
-                    </a>
-                </div>
-                <div class="tool-card">
-                    <div class="tool-icon">
-                        <i class="fas fa-lungs"></i>
-                    </div>
-                    <h3>ALSFRS Logger</h3>
-                    <p>筋萎縮性側索硬化症の機能評価スコアを効率的に記録・管理できるツール。</p>
-                    <span class="status">開発中</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- お問い合わせセクション -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">お問い合わせ</h2>
-            <div class="contact-content">
-                <p>ZaToolsでは、医療現場で役立つツールの開発を続けています。<br>
-                ご意見・ご感想、アプリの不具合、または「こんなツールが欲しい」といったアイデアがあれば、ぜひお聞かせください。</p>
-                <a href="https://forms.gle/wY98Wci4zPcH22ke7" class="contact-link" target="_blank">
-                    <i class="fas fa-comment-dots"></i>
-                    ご意見・ご感想フォーム
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- フッター -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <img src="images/logo.png" alt="ZaTools Logo" class="footer-logo-img">
-                </div>
-                <p>&copy; 2025 ZaTools. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        document.querySelector('.menu-toggle').addEventListener('click', function() {
-            document.querySelector('nav').classList.toggle('active');
-            this.classList.toggle('active');
-        });
-    </script>
+      </div>
+      <div class="products">
+        <article data-kind="app">
+          <div class="app-head">
+            <img class="app-icon" src="mmt/mmt.png" width="64" height="64" alt="">
+            <div><h3>MMT Calculator</h3><p class="category">徒手筋力検査</p></div>
+          </div>
+          <p class="summary">左右の筋力を記録し、髄節・支配神経ごとの分布や前回からの変化を確認できます。</p>
+          <div class="links">
+            <a href="./mmt/ja.html" aria-label="MMT Calculatorの機能を見る">機能を見る<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://apps.apple.com/jp/app/mmt-calculator/id6744838594" aria-label="MMT CalculatorをApp Storeで見る">App Store<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article data-kind="app">
+          <div class="app-head">
+            <img class="app-icon" src="eye.jpg" width="64" height="64" alt="">
+            <div><h3>NeuroEyeTools</h3><p class="category">眼球運動の診察</p></div>
+          </div>
+          <p class="summary">眼球運動を観察するための3種類の視覚刺激を、iPhoneやiPadの画面に表示できます。</p>
+          <div class="links"><a href="https://apps.apple.com/jp/app/neuroeyetools/id6769229079" aria-label="NeuroEyeToolsをApp Storeで見る">App Store<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </article>
+        <article data-kind="app">
+          <div class="app-head">
+            <img class="app-icon" src="evt.jpg" width="64" height="64" alt="">
+            <div><h3>EVTsimulator</h3><p class="category">血栓回収の機材管理</p></div>
+          </div>
+          <p class="summary">血栓回収に使うデバイスの長さや径をシミュレーションし、使用した機材を記録できます。</p>
+          <div class="links"><a href="https://apps.apple.com/jp/app/evtsimulator/id6744429676" aria-label="EVTsimulatorをApp Storeで見る">App Store<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </article>
+        <article data-kind="web">
+          <div class="app-head">
+            <span class="app-icon web-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="8" y="5" width="32" height="38" rx="7"/><path d="M15 15h18M15 23h3m5 0h3m5 0h2M15 31h3m5 0h3m5 0h2"/></svg>
+            </span>
+            <div><h3>MS_cal</h3><p class="category">多発性硬化症の評価</p></div>
+          </div>
+          <p class="summary">ブラウザで機能系統（FS）と歩行能力を入力し、EDSSスコアを確認できます。</p>
+          <div class="links"><a href="./mscal/index.html" aria-label="MS_calのWeb版を開く">Web版を開く<svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+        </article>
+      </div>
+      <div id="mmt-languages">
+        <div class="language-title"><svg aria-hidden="true"><use href="#globe"/></svg><span>MMT Calculator 4.1.0 の紹介</span></div>
+        <nav aria-label="MMT Calculator 4.1.0の紹介ページを言語で選ぶ">
+          <a href="./mmt/ja.html" lang="ja" hreflang="ja">日本語</a>
+          <a href="./mmt/en.html" lang="en" hreflang="en">English</a>
+          <a href="./mmt/de.html" lang="de" hreflang="de">Deutsch</a>
+          <a href="./mmt/ko.html" lang="ko" hreflang="ko">한국어</a>
+          <a href="./mmt/es.html" lang="es" hreflang="es">Español</a>
+          <a href="./mmt/it.html" lang="it" hreflang="it">Italiano</a>
+          <a href="./mmt/zh-Hant.html" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+        </nav>
+      </div>
+      <p class="sr" aria-live="polite" id="result"></p>
+    </div>
+  </section>
+  <section id="vision-mission" class="wrap about" aria-labelledby="about-title">
+    <div><p class="eyebrow">About ZaTools</p>
+    <h2 id="about-title">誇りを持って支える人の、<br>支えに。</h2></div>
+    <div class="story">
+      <p>前回の記録と比べて、今日の変化を確かめたい。<br>診察に必要な視覚刺激を、その場で表示したい。</p>
+      <p>ZaToolsの出発点は、神経内科の診療で何度も出会うこうした場面です。医療に携わる人が、目の前の患者さんに集中できるよう、一つひとつの操作を見直しながら開発しています。</p>
+    </div>
+  </section>
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-content">
+      <div><h2 id="contact-title">お問い合わせ</h2>
+      <p>ツールへのご意見や不具合をお知らせください。<br>患者さんを特定できる情報は入力しないでください。</p></div>
+      <a class="cta" href="https://forms.gle/wY98Wci4zPcH22ke7">お問い合わせフォーム<svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <small>© 2026 ZaTools</small>
+  <a href="#home">ページ上部へ<svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div></footer>
+<script>
+const filters = document.querySelector('.filter');
+const products = [...document.querySelectorAll('[data-kind]')];
+filters.addEventListener('click', (event) => {
+  const choice = event.target.closest('[data-show]');
+  if (!choice) return;
+  const kind = choice.dataset.show;
+  for (const button of filters.querySelectorAll('button')) {
+    button.setAttribute('aria-pressed', String(button === choice));
+  }
+  for (const product of products) {
+    product.hidden = kind !== 'all' && product.dataset.kind !== kind;
+  }
+  document.querySelector('#mmt-languages').hidden = kind === 'web';
+  document.querySelector('#result').textContent = products.filter(p => !p.hidden).length + '件のツールを表示中';
+});
+filters.hidden = false;
+</script>
 </body>
-</html> 
+</html>
