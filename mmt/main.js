@@ -56,4 +56,71 @@
       for (const el of document.querySelectorAll('#terms-body span')) el.hidden=el.lang !== button.dataset.name
     })
   })
+
+  // Keep the native disclosures and links usable without JavaScript.
+  const tour = document.querySelector('.walkthrough')
+  if (!tour) return
+  const steps = [...tour.querySelectorAll('details.step')]
+  const stage = document.createElement('div')
+  stage.className = 'stage'
+  const wide = matchMedia('(min-width: 801px)')
+  const shots = steps.map(step => step.querySelector('.shot'))
+  let active = 0
+  function showStep(index) {
+    active = index
+    if (!wide.matches) return
+    steps.forEach((step, i) => {
+      if (step.open !== (i === index)) step.open = i === index
+    })
+    const shot = shots[index]
+    if (!stage.contains(shot)) {
+      shot.querySelector('img').loading = 'eager'
+      stage.replaceChildren(shot)
+    }
+  }
+  function arrange() {
+    tour.classList.toggle('enhanced', wide.matches)
+    if (wide.matches) {
+      tour.append(stage)
+      shots.forEach(shot => shot.remove())
+      showStep(active)
+    } else {
+      stage.remove()
+      steps.forEach((step, i) => step.querySelector('.step-body').append(shots[i]))
+    }
+  }
+  steps.forEach((step, i) => {
+    step.addEventListener('toggle', () => {
+      if (step.open) showStep(i)
+    })
+    step.querySelector('summary').addEventListener('click', e => {
+      if (wide.matches) {
+        e.preventDefault()
+        showStep(i)
+      }
+    })
+  })
+  arrange()
+  if (wide.addEventListener) wide.addEventListener('change', arrange)
+  else wide.addListener(arrange)
+
+  const viewer = document.getElementById('viewer')
+  if (viewer && viewer.showModal) {
+    const content = viewer.querySelector('.expanded')
+    shots.forEach(shot => shot.addEventListener('click', e => {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return
+      e.preventDefault()
+      const img = new Image()
+      img.alt = shot.querySelector('img').alt
+      img.src = shot.href
+      content.replaceChildren(img)
+      viewer.showModal()
+      viewer.scrollTop = 0
+      content.scrollTop = 0
+    }))
+    viewer.addEventListener('click', e => {
+      if (e.target === viewer) viewer.close()
+    })
+    viewer.addEventListener('close', () => content.replaceChildren())
+  }
 })()

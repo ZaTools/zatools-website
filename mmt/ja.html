@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MMT Calculator | 徒手筋力検査の記録・比較アプリ</title>
-<meta name="description" content="MMT Calculatorは、iPhone・iPadで徒手筋力検査（MMT）の結果を記録するアプリです。左右の筋力を入力し、標準MMTの記録を最大3回分まで比較。点数が変わった項目を確認し、結果をPDFで共有できます。">
+<meta name="description" content="iPhone・iPadで徒手筋力検査（MMT）の結果を記録。筋力低下の分布を髄節・支配神経ごとに確認し、関連する筋を追加評価できます。最大3回の比較と、1回分の結果をまとめたA4 PDFの表示・共有に対応します。">
 <meta name="theme-color" content="#021326">
 <link rel="icon" href="./mmt.png" type="image/png">
 <link rel="canonical" href="https://zatools.github.io/zatools-website/mmt/ja.html">
@@ -19,18 +19,18 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="ZaTools">
 <meta property="og:title" content="MMT Calculator | 徒手筋力検査の記録・比較アプリ">
-<meta property="og:description" content="MMT Calculatorは、iPhone・iPadで徒手筋力検査（MMT）の結果を記録するアプリです。左右の筋力を入力し、標準MMTの記録を最大3回分まで比較。点数が変わった項目を確認し、結果をPDFで共有できます。"><meta property="og:url" content="https://zatools.github.io/zatools-website/mmt/ja.html"><meta property="og:image" content="https://zatools.github.io/zatools-website/mmt/arm.jpg"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MMT Calculator | 徒手筋力検査の記録・比較アプリ", "inLanguage": "ja", "description": "MMT Calculatorは、iPhone・iPadで徒手筋力検査（MMT）の結果を記録するアプリです。左右の筋力を入力し、標準MMTの記録を最大3回分まで比較。点数が変わった項目を確認し、結果をPDFで共有できます。", "publisher": {"@type": "Organization", "name": "ZaTools", "url": "https://zatools.github.io/zatools-website/"}, "about": {"@type": "MobileApplication", "name": "MMT Calculator", "applicationCategory": "MedicalApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/app/id6744838594", "image": "https://zatools.github.io/zatools-website/mmt/mmt.png"}, "url": "https://zatools.github.io/zatools-website/mmt/ja.html", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ZaTools", "item": "https://zatools.github.io/zatools-website/"}, {"@type": "ListItem", "position": 2, "name": "MMT Calculator", "item": "https://zatools.github.io/zatools-website/mmt/ja.html"}]}, "dateModified": "2026-12-26"}</script>
+<meta property="og:description" content="iPhone・iPadで徒手筋力検査（MMT）の結果を記録。筋力低下の分布を髄節・支配神経ごとに確認し、関連する筋を追加評価できます。最大3回の比較と、1回分の結果をまとめたA4 PDFの表示・共有に対応します。"><meta property="og:url" content="https://zatools.github.io/zatools-website/mmt/ja.html"><meta property="og:image" content="https://zatools.github.io/zatools-website/mmt/arm.jpg"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "MMT Calculator | 徒手筋力検査の記録・比較アプリ", "inLanguage": "ja", "description": "iPhone・iPadで徒手筋力検査（MMT）の結果を記録。筋力低下の分布を髄節・支配神経ごとに確認し、関連する筋を追加評価できます。最大3回の比較と、1回分の結果をまとめたA4 PDFの表示・共有に対応します。", "publisher": {"@type": "Organization", "name": "ZaTools", "url": "https://zatools.github.io/zatools-website/"}, "about": {"@type": "MobileApplication", "name": "MMT Calculator", "applicationCategory": "MedicalApplication", "operatingSystem": "iOS, iPadOS", "installUrl": "https://apps.apple.com/app/id6744838594", "softwareVersion": "4.1.0", "inLanguage": ["ja", "en", "de", "ko", "es", "it", "zh-Hant"], "image": "https://zatools.github.io/zatools-website/mmt/mmt.png", "screenshot": ["https://zatools.github.io/zatools-website/mmt/screens/ja-input.png", "https://zatools.github.io/zatools-website/mmt/screens/ja-roots.png", "https://zatools.github.io/zatools-website/mmt/screens/ja-finding.png", "https://zatools.github.io/zatools-website/mmt/screens/ja-guide.png", "https://zatools.github.io/zatools-website/mmt/screens/ja-timeline.png"]}, "url": "https://zatools.github.io/zatools-website/mmt/ja.html", "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ZaTools", "item": "https://zatools.github.io/zatools-website/"}, {"@type": "ListItem", "position": 2, "name": "MMT Calculator", "item": "https://zatools.github.io/zatools-website/mmt/ja.html"}]}, "dateModified": "2026-12-29"}</script>
 <link rel="preload" as="image" href="./arm.jpg">
-<link rel="stylesheet" href="./style.css">
-<script src="./main.js" defer></script>
+<link rel="stylesheet" href="./style.css?v=4.1.0">
+<script src="./main.js?v=4.1.0" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">本文へ移動</a>
 <div class="night">
 <header><div class="shell mast">
 <a href="#top" class="brand"><img width="44" height="44" src="./mmt.png" alt="">MMT Calculator</a>
-<nav id="nav" class="links"><a href="#features">主な機能</a><a href="#terms">用語の表示</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></nav>
+<nav id="nav" class="links"><a href="#features">主な機能</a><a href="#pdf">PDF</a><a href="#terms">用語の表示</a><a href="#faq">よくある質問</a><a href="#support">サポート</a></nav>
 <div class="actions">
 <details class="locale"><summary aria-label="言語を選ぶ · 日本語"><svg class="ic globe" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M2.5 12h19"/></svg><span>日本語</span><svg class="ic chevron" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div><a lang="ja" hreflang="ja" href="./ja.html" aria-current="page">日本語<svg class="ic check" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg></a><a lang="en" hreflang="en" href="./en.html">English</a><a lang="de" hreflang="de" href="./de.html">Deutsch</a><a lang="ko" hreflang="ko" href="./ko.html">한국어</a><a lang="es" hreflang="es" href="./es.html">Español</a><a lang="it" hreflang="it" href="./it.html">Italiano</a><a lang="zh-Hant" hreflang="zh-Hant" href="./zh-Hant.html">繁體中文</a></div></details>
 <button class="mobile" type="button" aria-controls="nav" aria-expanded="false" aria-label="メニュー"><svg class="ic burger" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/><path d="m5 5 14 14M5 19 19 5"/></svg></button>
@@ -39,30 +39,85 @@
 <div class="hero"><div class="shell lead">
 <img class="artwork" fetchpriority="high" width="1536" height="1024" src="./arm.jpg" alt="">
 <div class="leadcopy">
-<div class="caption">徒手筋力検査（MMT）</div>
-<h1><span>筋力を記録し、</span> <span>変化をたどる。</span></h1>
-<p class="intro">iPhone・iPadで左右の筋力を記録し、筋と神経のつながりを図で確認。再評価では、前回から点数が変わった筋をひと目で見比べられます。</p>
+<div class="caption">徒手筋力検査（MMT）<span>4.1.0</span></div>
+<h1><span>筋力の分布から、</span> <span>次の評価へ。</span></h1>
+<p class="intro">左右の筋力を入力すると、低下の分布がグラフに。髄節や支配神経から次に調べる筋を選び、前回からの変化も確認できます。</p>
 <div class="get"><a class="download" href="https://apps.apple.com/app/id6744838594"><img alt="App Storeでダウンロード" height="52" src="./badge-ja.svg"></a><span><svg class="ic devices" aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2.5" width="14" height="19" rx="2"/><rect x="12" y="8" width="10" height="13.5" rx="1.75" fill="var(--night)"/><path d="M16 19h2M7 18.5h2"/></svg>iPhone・iPad 対応</span></div>
-
+<p class="availability">このページは4.1.0向けです。配信状況はApp Storeでご確認ください。</p>
+<a class="explore" href="#features">アプリの画面<svg class="ic down" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M5 13l7 7 7-7"/></svg></a>
 </div></div></div>
-<section id="features" class="white"><div class="shell">
-<h2>徒手筋力検査の記録から再評価まで</h2>
-<div class="features"><article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11h-5a5 5 0 0 0-5 5v33a5 5 0 0 0 5 5h30a5 5 0 0 0 5-5V16a5 5 0 0 0-5-5h-5"/><rect x="22" y="6" width="20" height="10" rx="4"/><path class="light" d="m21 29 3 3 5-6m-8 16 3 3 5-6"/><path d="M35 30h8M35 43h8"/></svg><h3>手技を確かめながら記録</h3><p>筋名、関節、動作から検査する筋を選び、片側または両側の点数を入力。検査中に姿勢や固定、抵抗のかけ方を確認し、そのまま記録に戻れます。</p></article>
-<article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v20m4-23 21 10m-21 16 21-10m6-9V16m0 22v10"/><circle cx="15" cy="16" r="5.5"/><circle cx="15" cy="48" r="5.5"/><circle class="light" cx="46" cy="32" r="7"/><circle cx="46" cy="11" r="4"/><circle cx="46" cy="53" r="4"/></svg><h3>筋と神経のつながりを確認</h3><p>評価した筋から、同じ神経根や末梢神経が関わる筋を探せます。未評価の筋だけに絞り込み、次に調べる筋をまとめて追加できます。</p></article>
-<article><svg width="55" height="55" aria-hidden="true" viewBox="0 0 64 64" stroke-width="2.9" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10v39a4 4 0 0 0 4 4h42"/><path class="light" d="m16 37 11-12 11 6 15-17"/><g fill="white"><circle cx="16" cy="37" r="3.5"/><circle cx="27" cy="25" r="3.5"/><circle cx="38" cy="31" r="3.5"/><circle cx="53" cy="14" r="3.5"/></g></svg><h3>前回からの変化を比較</h3><p>前回と同じ項目で再評価し、標準MMTの記録を最大3回分まで比較。点数が変わった項目に絞って確認し、結果をA4のPDFで共有できます。</p></article>
+<section id="features" class="white" aria-labelledby="feature-title"><div class="shell walkthrough">
+<div class="tour">
+<h2 id="feature-title">記録から再評価まで</h2>
+<div class="steps">
+<details class="step" id="step-input" open>
+<summary><span class="num" aria-hidden="true">01</span><span>左右の筋力を記録</span><svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+<div class="step-body">
+<p>筋名、関節、動作から調べる筋を探せます。標準MMTでは片側または両側の点数を0〜5で入力。簡易評価では、筋力が低下している筋だけを選びます。</p>
+<a class="shot" href="./screens/ja-input.png" aria-label="画面を拡大 · 上肢の標準MMTで、筋ごとに右と左の点数を入力する画面">
+<img loading="lazy" decoding="async" src="./screens/ja-input.png" width="1206" height="2622" alt="上肢の標準MMTで、筋ごとに右と左の点数を入力する画面">
+<span><svg class="ic enlarge" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg>画面を拡大</span></a>
+</div></details>
+<details class="step" id="step-roots">
+<summary><span class="num" aria-hidden="true">02</span><span>分布から次に調べる筋を選ぶ</span><svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+<div class="step-body">
+<p>標準MMTのグラフでは、髄節ごとの参考スコアと、支配神経ごとの低下筋数を確認できます。保存した結果で髄節名や神経名をタップし、「複数選択」で未評価の筋を選び、まとめて追加評価できます。</p>
+<a class="shot" href="./screens/ja-roots.png" aria-label="画面を拡大 · 髄節ごとの参考スコアと支配神経ごとの分布を左右で比較するグラフ">
+<img loading="lazy" decoding="async" src="./screens/ja-roots.png" width="1206" height="2622" alt="髄節ごとの参考スコアと支配神経ごとの分布を左右で比較するグラフ">
+<span><svg class="ic enlarge" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg>画面を拡大</span></a>
+</div></details>
+<details class="step" id="step-finding">
+<summary><span class="num" aria-hidden="true">03</span><span>関連する所見の可能性を表示</span><svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+<div class="step-body">
+<p>上肢の標準MMTで、同じ側の点数が5つの比較パターンのいずれかに合うと、MMT欄に関連する所見の名前が表示されます。欄を開くと比較した点数がわかり、所見名をタップすると比較する筋と論文の概要を確認できます。この比較だけで疾患を診断・除外することはできません。</p>
+<a class="shot" href="./screens/ja-finding.png" aria-label="画面を拡大 · 同じ側の点数と関連する所見、追加候補の筋を表示した評価詳細">
+<img loading="lazy" decoding="async" src="./screens/ja-finding.png" width="1206" height="2622" alt="同じ側の点数と関連する所見、追加候補の筋を表示した評価詳細">
+<span><svg class="ic enlarge" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg>画面を拡大</span></a>
+</div></details>
+<details class="step" id="step-guide">
+<summary><span class="num" aria-hidden="true">04</span><span>検査中に手技を確認</span><svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+<div class="step-body">
+<p>検査肢位、固定する部位、抵抗のかけ方を確認し、入力中の評価に戻れます。手技の解説には幸原伸夫先生の監修コメントを反映し、出典を記載しています。</p>
+<a class="shot" href="./screens/ja-guide.png" aria-label="画面を拡大 · 検査の手順と注意点を確認し、評価に戻れる手技の画面">
+<img loading="lazy" decoding="async" src="./screens/ja-guide.png" width="1206" height="2622" alt="検査の手順と注意点を確認し、評価に戻れる手技の画面">
+<span><svg class="ic enlarge" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg>画面を拡大</span></a>
+</div></details>
+<details class="step" id="step-timeline">
+<summary><span class="num" aria-hidden="true">05</span><span>最大3回の記録を比較</span><svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary>
+<div class="step-body">
+<p>同じ患者ID・同じ部位の標準MMTを最大3回分、並べて比較できます。点数が変わった筋や、直前の列に点数があり今回未評価の筋に絞れます。</p>
+<a class="shot" href="./screens/ja-timeline.png" aria-label="画面を拡大 · 標準MMTの3回の記録を並べ、変化した点数を強調した画面">
+<img loading="lazy" decoding="async" src="./screens/ja-timeline.png" width="1206" height="2622" alt="標準MMTの3回の記録を並べ、変化した点数を強調した画面">
+<span><svg class="ic enlarge" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="M10 7v6M7 10h6M15 15l6 6"/></svg>画面を拡大</span></a>
+</div></details></div>
 </div>
 </div></section>
+<dialog id="viewer" aria-label="アプリの画面">
+<form method="dialog"><button aria-label="閉じる" autofocus><svg class="ic close" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form>
+<div class="expanded"></div>
+</dialog>
+<section id="pdf" aria-labelledby="pdf-title"><div class="shell report">
+<div class="report-copy">
+<h2 id="pdf-title">A4のPDFをアプリで確認</h2>
+<p>評価直後や履歴から「評価詳細」を開き、右上の「…」で「A4サマリーを表示（PDF）」を選びます。共有せずにその場で拡大して読めます。</p><p>PDFには1回分の結果と参考グラフが入ります。簡易評価で選んだ筋には「低下」と表示されます。保存や共有をしたいときは、プレビュー右上の共有ボタンから操作できます。</p>
+<a href="./reports/ja.pdf" class="pdf-link" type="application/pdf">PDFの見本を開く<svg class="ic arrow" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<p class="example">架空の記録を使った標準MMTの例です。</p>
+</div>
+<a class="page-link" href="./reports/ja.pdf" type="application/pdf" aria-label="PDFの見本を開く · 架空の記録を使った標準MMTの例です。">
+<img width="623" height="880" loading="lazy" src="./reports/ja.png" alt="架空の記録を使った標準MMTの例です。"></a>
+</div></section>
 <section id="terms"><div class="shell terms">
-<div><h2>筋名と神経名を見比べる</h2><p>手元の教科書と照らし合わせたいときは、操作画面の言語を保ったまま、筋名と神経名の表記を切り替えられます。下の例で違いをお試しください。</p><p class="release">アプリは現在、日本語と英語に対応しています。次回のアップデートで、ドイツ語・韓国語・スペイン語・イタリア語・中国語（繁体字）を追加予定です。</p></div>
+<div><h2>筋名と神経名を見比べる</h2><p>手元の教科書と照らし合わせたいときは、操作画面の言語を保ったまま、筋名と神経名の表記を切り替えられます。下の例で違いをお試しください。</p><p class="release">バージョン4.1.0では、操作画面、臨床徴候の解説、論文の概要、PDFレポートを日本語、英語、ドイツ語、韓国語、スペイン語、イタリア語、中国語（繁体字）の7言語で利用できます。</p></div>
 <div class="sample">
 <div class="choices" role="group" aria-label="用語の表示言語"><button type="button" data-name="ja" lang="ja" aria-controls="terms-body" aria-pressed="true">日本語</button><button type="button" data-name="en" lang="en" aria-controls="terms-body" aria-pressed="false">English</button><button type="button" data-name="la" lang="ja" aria-controls="terms-body" aria-pressed="false">ラテン語</button></div>
 <table aria-label="表記の例"><thead><tr><th scope="col">筋名</th><th scope="col">末梢神経名</th></tr></thead>
 <tbody id="terms-body" aria-live="polite" aria-atomic="true"><tr><td><span lang="ja">三角筋</span><span lang="en" hidden>Deltoid muscle</span><span lang="la" hidden>Musculus deltoideus</span></td><td><span lang="ja">腋窩神経</span><span lang="en" hidden>Axillary nerve</span><span lang="la" hidden>Nervus axillaris</span></td></tr><tr><td><span lang="ja">上腕三頭筋</span><span lang="en" hidden>Triceps brachii</span><span lang="la" hidden>Musculus triceps brachii</span></td><td><span lang="ja">橈骨神経</span><span lang="en" hidden>Radial nerve</span><span lang="la" hidden>Nervus radialis</span></td></tr><tr><td><span lang="ja">大殿筋</span><span lang="en" hidden>Gluteus maximus</span><span lang="la" hidden>Musculus gluteus maximus</span></td><td><span lang="ja">下殿神経</span><span lang="en" hidden>Inferior gluteal nerve</span><span lang="la" hidden>Nervus gluteus inferior</span></td></tr></tbody></table></div></div></section>
 <section class="white" id="faq"><div class="shell questions"><h2>よくある質問</h2><div><details><summary>どんな人が使えますか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>医師、理学療法士、作業療法士と、これらの分野を学ぶ学生向けです。診察中の記録や再評価、実習での手技の確認に使えます。</p></div></details>
-<details><summary>前回の記録と比較するには？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>同じ患者IDかつ同じ部位（上肢または下肢）の標準MMTが対象です。前回の検査項目を引き継ぎ、点数は空欄から入力できます。必要なときだけ以前の点数を表示できます。</p></div></details>
+<details><summary>前回の記録と比較するには？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>同じ患者ID・同じ部位（上肢または下肢）の標準MMTが対象です。前回の検査項目を引き継ぎ、今回の点数は空欄から入力します。再評価を始めるときに、前回の点数を表示するか選べます。</p></div></details>
 <details><summary>氏名や患者IDの入力は必須ですか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>どちらも省略できます。経時比較には、同じ方に個人を特定できない共通のコードを使ってください。記録は端末に保存されます。書き出したPDFやバックアップも含めて、安全に管理してください。</p></div></details>
-<details><summary>アプリの言語はどこで変更できますか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>現在は設定で日本語と英語を切り替えられます。7言語対応版では設定の地球儀から表示言語を選べます。筋名・神経名の言語も別に選択できます。</p></div></details>
-<details><summary>手技の出典はどこで確認できますか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>アプリの各手技の解説から、該当する出典を確認できます。設定には参考文献の一覧があります。以下はアプリに収録されている出典表記です。</p><ul lang="ja"><li>① 末梢神経と筋のみかた</li><li>② MMT・針筋電図ガイドブック</li><li>③ 新・徒手筋力検査法</li><li>④ エキスパートオピニオン（幸原伸夫先生による監修コメント）</li></ul></div></details>
+<details><summary>アプリの言語はどこで変更できますか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>設定の地球儀から表示言語を選ぶと、臨床徴候の解説とPDFも同じ言語に切り替わります。筋名と神経名の表記は別に選べます。</p></div></details>
+<details><summary>「関連する所見」が出たら、どう読み取ればよいですか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>入力した点数が特定の比較条件に合ったことを示します。この比較だけで疾患を診断したり、除外したりすることはできません。「筋・神経の参照」の「臨床徴候」では、上肢・下肢の9項目の解説や論文の概要を読み、PubMedで原著の情報を確認できます。</p></div></details>
+<details><summary>手技の出典はどこで確認できますか？<svg class="ic plus" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><path d="M12 4v16"/></svg></summary><div><p>アプリの各手技の解説から、該当する出典を確認できます。設定には参考文献の一覧があります。以下はアプリに収録されている出典の例です。</p><ul lang="ja"><li>① 末梢神経と筋のみかた</li><li>② MMT・針筋電図ガイドブック</li><li>③ 新・徒手筋力検査法</li><li>④ エキスパートオピニオン（幸原伸夫先生による監修コメント）</li></ul></div></details>
 </div></div></section>
 <section id="support"><div class="shell help"><div><h2>お問い合わせ</h2><p>使い方のご質問や改善のご要望をお寄せください。患者さんの情報は入力しないでください。</p></div>
 <a class="form" href="https://docs.google.com/forms/d/e/1FAIpQLSdnzSs7WZvkv50tmdcXRiwwW_7xHeZISoiSNnDTf8sGaZnfbQ/viewform?usp=pp_url&amp;entry.1731366926=MMT+Calculator">問い合わせフォーム</a></div></section>
